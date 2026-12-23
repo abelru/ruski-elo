@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Site icon: Fisher-green F with a red solo cup of beer (ping pong ball in it) tucked under the F's middle bar. Colours from css/tokens.css. -->
+  <rect width="512" height="512" rx="96" fill="#060806"/>
+  <!-- F -->
+  <path fill="#1FA34A" d="M62 52H446V140H164V200H340V280H164V460H62Z"/>
+  <!-- cup body -->
+  <path fill="#C8262E" d="M196 300H470L440 474Q438 486 426 486H240Q228 486 226 474Z"/>
+  <!-- solo cup ridges -->
+  <path fill="none" stroke="#A91F26" stroke-width="10" d="M206 356H460M216 416H450"/>
+  <!-- rim, beer, foam -->
+  <ellipse cx="333" cy="300" rx="142" ry="30" fill="#F6F3EC"/>
+  <ellipse cx="333" cy="302" rx="122" ry="20" fill="#D8A23A"/>
+  <path fill="#F3EFE6" opacity=".85" d="M222 296Q260 282 300 290Q330 278 365 290Q405 282 444 296Q420 288 333 286Q246 288 222 296Z"/>
+  <!-- ping pong ball sitting in the beer -->
+  <circle cx="388" cy="282" r="40" fill="#F3EFE6"/>
+  <circle cx="374" cy="268" r="11" fill="#FFFFFF" opacity=".9"/>
+</svg>
